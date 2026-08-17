@@ -1,0 +1,4 @@
+interface:
+  display_name: "电子硬件面试教练"
+  short_description: "覆盖电子硬件全领域的面试准备、复盘、模拟追问和薄弱点复习管理"
+  default_prompt: "Use $hardware-interview-coach to analyze my hardware interview notes and create a focused review plan."

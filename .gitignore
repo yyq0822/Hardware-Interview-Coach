@@ -1,0 +1,30 @@
+# Personal interview data
+.interview-coach/
+**/.interview-coach/
+
+# Resumes and interview source documents
+*.pdf
+*.doc
+*.docx
+*.rtf
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Temporary output
+tmp/
+temp/
+*.log
