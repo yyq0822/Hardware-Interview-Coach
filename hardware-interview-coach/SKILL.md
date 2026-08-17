@@ -1,6 +1,6 @@
 ---
 name: hardware-interview-coach
-description: Specialized electronic-hardware interview preparation, text-based post-interview review, project deep-dives, mock interviews, technical answer evaluation, weakness tracking, and study planning. Use for hardware, electronics, analog, digital, power, MCU, embedded hardware, PCB, signal/power integrity, EMC/ESD, RF, FPGA, semiconductor, test/debug, manufacturing, reliability, or system-design interviews; for analyzing a resume or job description for those roles; or when maintaining a candidate's hardware interview records. Do not use for real-time interview assistance or invented project experience.
+description: Specialized electronic-hardware interview preparation, text-based post-interview review, project deep-dives, mock interviews, technical answer evaluation, weakness tracking, and study planning. Use for hardware, electronics, analog, digital, power, MCU, embedded hardware, PCB, signal/power integrity, EMC/ESD, RF, optoelectronics, photonics hardware, fiber sensing, OFDR, FPGA, semiconductor, test/debug, manufacturing, reliability, or system-design interviews; for analyzing a resume or job description for those roles; or when maintaining a candidate's hardware interview records. Do not use for real-time interview assistance or invented project experience.
 ---
 
 # Hardware Interview Coach
@@ -46,6 +46,7 @@ Identify up to three relevant domains per question:
 | PCB, SI, PI | `references/pcb-si-pi.md` |
 | EMC, ESD, protection | `references/emc-esd.md` |
 | RF, wireless, antennas | `references/rf-wireless.md` |
+| Optoelectronics, photonics hardware, fiber sensing, OFDR | `references/optoelectronics-ofdr.md` |
 | FPGA and digital logic | `references/fpga-digital-logic.md` |
 | Semiconductors/components | `references/semiconductor-components.md` |
 | Test and debug | `references/test-debug.md` |

@@ -15,6 +15,7 @@
 - PCB、信号完整性与电源完整性
 - EMC、ESD、接地与保护
 - 射频、无线与天线
+- 光电硬件、光纤传感与 OFDR
 - FPGA 与数字逻辑
 - 半导体器件与元器件选型
 - 测试、测量与硬件调试
@@ -77,7 +78,7 @@ cp -R /path/to/hardware-interview-coach .agents/skills/
 
 ### 自动触发
 
-当请求明确涉及硬件面试、硬件简历分析、PCB、电源、模拟电路、MCU、射频、FPGA、EMC 或硬件调试复盘时，Codex也可能自动选择本 Skill。
+当请求明确涉及硬件面试、硬件简历分析、PCB、电源、模拟电路、MCU、射频、光电硬件、光纤传感、OFDR、FPGA、EMC 或硬件调试复盘时，Codex也可能自动选择本 Skill。
 
 如果希望稳定使用指定流程，仍建议显式写出 `$hardware-interview-coach`。
 
