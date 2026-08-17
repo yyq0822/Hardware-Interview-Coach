@@ -476,26 +476,6 @@ hardware-interview-coach/
 
 README 等发布文档位于仓库根目录，不混入运行时 Skill 文件夹。
 
-## 发布到 GitHub
-
-创建空的 GitHub 仓库后，在本目录执行：
-
-```bash
-git init
-git add README.md .gitignore hardware-interview-coach
-git commit -m "Initial release of hardware interview coach skill"
-git branch -M main
-git remote add origin https://github.com/yyq0822/Hardware-Interview-Coach.git
-git push -u origin main
-```
-
-发布前检查：
-
-1. 用 `git status` 和 `git diff --cached` 检查提交内容。
-2. 确认没有 `.interview-coach/`、简历、JD 或面试记录。
-3. 选择并添加合适的开源许可证；当前目录未预设许可证。
-4. 在新的 Codex 环境中从 GitHub 安装并做一次复盘测试。
-
 ## 常见问题
 
 ### Skill 没有自动出现怎么办？
